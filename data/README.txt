@@ -1,0 +1,1 @@
+The first successful run downloads the Seaborn Titanic dataset, selects survived, pclass, sex, age and fare, cleans it, and saves titanic_selected.csv here. An internet connection is needed for this first retrieval. You may alternatively pass your own compatible CSV with --input.

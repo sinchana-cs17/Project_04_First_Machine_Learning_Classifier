@@ -1,0 +1,26 @@
+{
+  "rows_after_cleaning": 714,
+  "training_rows": 571,
+  "test_rows": 143,
+  "baseline_majority_class": 0,
+  "baseline_accuracy": 0.5944055944055944,
+  "model_accuracy": 0.7972027972027972,
+  "model_beats_baseline": true,
+  "probability_mean_squared_error": 0.15186863244048682,
+  "confusion_matrix": [
+    [
+      72,
+      13
+    ],
+    [
+      16,
+      42
+    ]
+  ],
+  "feature_importances": {
+    "pclass": 0.23500297782532523,
+    "sex": 0.5450754843202874,
+    "age": 0.13756979821697685,
+    "fare": 0.08235173963741055
+  }
+}
